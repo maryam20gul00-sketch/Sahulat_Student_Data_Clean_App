@@ -1,3 +1,4 @@
+<<<<<<< HEAD
 # Sahulat — Student Data Cleaning Studio
 
 Sahulat is a Streamlit application for school administrators, teachers and data
@@ -322,3 +323,6 @@ inconsistent categories. See `sample_data/README.md` for the details.
 ## License
 
 Released for educational and internal school use. Adapt freely.
+=======
+# Sahulat_Student_Data_Clean
+>>>>>>> 7c83bee452352ab5e4e97d44095df6c70f1c7499
