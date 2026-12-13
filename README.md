@@ -8,6 +8,8 @@ review an audit report, and download a tidy CSV or formatted Excel workbook.
 
 The original upload is never modified — not on disk and not in memory.
 
+Streamlit link added: https://maryam20gul00-sketch-sahulat-student-data-clean-app-app-auu6w2.streamlit.app/
+
 ```
 Upload  →  Analyse  →  Clean  →  Report  →  Export
 ```
